@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" role="img" aria-label="whoami">
+  <style>
+    .m{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;font-size:14px}
+    .l{opacity:0;animation:in .4s ease forwards}
+    @keyframes in{to{opacity:1}}
+    .cur{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+  </style>
+  <rect width="560" height="300" rx="14" fill="#0F0A24" stroke="#7C5CFF" stroke-opacity=".5"/>
+  <rect width="560" height="36" rx="14" fill="#1C1342"/>
+  <rect y="22" width="560" height="14" fill="#1C1342"/>
+  <circle cx="22" cy="18" r="6" fill="#FF5F57"/><circle cx="42" cy="18" r="6" fill="#FEBC2E"/><circle cx="62" cy="18" r="6" fill="#28C840"/>
+  <text class="m" x="280" y="23" fill="#A99BE6" text-anchor="middle" font-size="12">astro@moon: ~</text>
+  <g class="m">
+    <text class="l" style="animation-delay:.2s" x="20" y="66"><tspan fill="#28C840">astro@moon</tspan><tspan fill="#fff">:</tspan><tspan fill="#7C9CFF">~</tspan><tspan fill="#fff">$ python astro.py</tspan></text>
+    <text class="l" style="animation-delay:.8s" x="20" y="96" fill="#C792EA">class <tspan fill="#FFCB6B">AstroSoftware</tspan><tspan fill="#fff">:</tspan></text>
+    <text class="l" style="animation-delay:1.2s" x="44" y="120" fill="#fff">nombre   = <tspan fill="#C3E88D">"AstroSoftware"</tspan></text>
+    <text class="l" style="animation-delay:1.6s" x="44" y="144" fill="#fff">rol      = <tspan fill="#C3E88D">"Dev de Software &amp; Bots"</tspan></text>
+    <text class="l" style="animation-delay:2.0s" x="44" y="168" fill="#fff">stack    = [<tspan fill="#C3E88D">"Python"</tspan>, <tspan fill="#C3E88D">"discord.py"</tspan>, <tspan fill="#C3E88D">"CTk"</tspan>]</text>
+    <text class="l" style="animation-delay:2.4s" x="44" y="192" fill="#fff">idiomas  = [<tspan fill="#C3E88D">"ES"</tspan>, <tspan fill="#C3E88D">"EN"</tspan>, <tspan fill="#C3E88D">"IT"</tspan>]</text>
+    <text class="l" style="animation-delay:2.8s" x="44" y="216" fill="#fff">tema     = <tspan fill="#C3E88D">"dark &amp; space"</tspan> <tspan fill="#676E95"># 🌌</tspan></text>
+    <text class="l" style="animation-delay:3.4s" x="20" y="252" fill="#82AAFF">&gt;&gt;&gt; <tspan fill="#fff">Listo para despegar 🚀</tspan></text>
+    <rect class="l cur" style="animation-delay:3.6s" x="20" y="266" width="9" height="16" fill="#7C5CFF"/>
+  </g>
+</svg>

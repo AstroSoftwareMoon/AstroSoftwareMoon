@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="AstroSoftware">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0620"/>
+      <stop offset="0.55" stop-color="#1A0F45"/>
+      <stop offset="1" stop-color="#2B1470"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#D9D2FF"/>
+      <stop offset="1" stop-color="#9C88FF"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7C5CFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#B9A8FF"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD166"/>
+      <stop offset="1" stop-color="#FF5C8A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .s{fill:#fff;animation:tw 3s ease-in-out infinite}
+    .s2{animation-delay:1s}.s3{animation-delay:2s}
+    @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+    .rocket{animation:fly 6s ease-in-out infinite}
+    @keyframes fly{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-12px)}}
+    .orbit{transform-box:view-box;transform-origin:930px 160px;animation:spin 14s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .shoot{animation:shoot 7s linear infinite}
+    @keyframes shoot{0%{transform:translate(0,0);opacity:0}5%{opacity:1}15%{transform:translate(-260px,130px);opacity:0}100%{opacity:0}}
+    .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#sky)"/>
+    <!-- stars -->
+    <g>
+      <circle class="s" cx="60" cy="40" r="1.6"/><circle class="s s2" cx="140" cy="250" r="1.2"/>
+      <circle class="s s3" cx="210" cy="90" r="1.8"/><circle class="s" cx="300" cy="280" r="1.3"/>
+      <circle class="s s2" cx="380" cy="30" r="1.5"/><circle class="s s3" cx="470" cy="270" r="1.1"/>
+      <circle class="s" cx="540" cy="60" r="1.4"/><circle class="s s2" cx="610" cy="290" r="1.7"/>
+      <circle class="s s3" cx="690" cy="35" r="1.2"/><circle class="s" cx="760" cy="260" r="1.5"/>
+      <circle class="s s2" cx="1080" cy="40" r="1.6"/><circle class="s s3" cx="1150" cy="140" r="1.3"/>
+      <circle class="s" cx="1120" cy="280" r="1.8"/><circle class="s s2" cx="40" cy="160" r="1.2"/>
+      <circle class="s s3" cx="820" cy="110" r="1.1"/><circle class="s" cx="1010" cy="300" r="1.4"/>
+    </g>
+    <g class="shoot"><line x1="1100" y1="30" x2="1160" y2="0" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".8"/></g>
+    <!-- moon -->
+    <circle cx="930" cy="160" r="150" fill="url(#glow)"/>
+    <circle cx="930" cy="160" r="78" fill="url(#moon)"/>
+    <circle cx="900" cy="135" r="12" fill="#B3A3FF" opacity=".55"/>
+    <circle cx="955" cy="185" r="17" fill="#B3A3FF" opacity=".45"/>
+    <circle cx="960" cy="125" r="7" fill="#B3A3FF" opacity=".5"/>
+    <circle cx="905" cy="195" r="6" fill="#B3A3FF" opacity=".5"/>
+    <!-- orbiting satellite -->
+    <ellipse cx="930" cy="160" rx="125" ry="125" fill="none" stroke="#7C5CFF" stroke-opacity=".35" stroke-dasharray="4 8"/>
+    <g class="orbit">
+      <g transform="translate(1055 160)">
+        <rect x="-6" y="-6" width="12" height="12" rx="2" fill="#E6E0FF"/>
+        <rect x="-22" y="-4" width="13" height="8" fill="#5865F2"/>
+        <rect x="9" y="-4" width="13" height="8" fill="#5865F2"/>
+      </g>
+    </g>
+    <!-- rocket -->
+    <g transform="translate(735 80)"><g class="rocket"><g transform="rotate(35)">
+      <path d="M0 -38 C14 -24 16 0 12 22 L-12 22 C-16 0 -14 -24 0 -38Z" fill="#F4F1FF"/>
+      <circle cx="0" cy="-8" r="7" fill="#7C5CFF" stroke="#2B1470" stroke-width="2"/>
+      <path d="M-12 8 L-24 28 L-12 22Z M12 8 L24 28 L12 22Z" fill="#FF5C8A"/>
+      <path d="M-8 22 L8 22 L0 52Z" fill="url(#flame)"/>
+    </g></g></g>
+    <!-- text -->
+    <text class="t" x="70" y="140" font-size="64" font-weight="800" fill="url(#title)">AstroSoftware</text>
+    <text class="t" x="72" y="185" font-size="24" fill="#CFC6FF">Desarrollador de Software &amp; Bots de Discord</text>
+    <g transform="translate(72 215)">
+      <rect width="110" height="34" rx="17" fill="#3776AB"/>
+      <text class="t" x="55" y="23" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Python</text>
+      <rect x="122" width="130" height="34" rx="17" fill="#5865F2"/>
+      <text class="t" x="187" y="23" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Discord Bots</text>
+      <rect x="264" width="140" height="34" rx="17" fill="#7C5CFF"/>
+      <text class="t" x="334" y="23" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Desktop GUIs</text>
+    </g>
+  </g>
+</svg>
